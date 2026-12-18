@@ -1,6 +1,6 @@
 name: Getränke-Tracker
 description: Strichliste für den Getränke-Kühlschrank (Guthaben, Einkäufe, Kniffel)
-version: "sha-7ecea3e"
+version: "sha-f1355f4"
 slug: getraenke
 url: https://github.com/lsvllr/getraenke-tracker
 arch:
