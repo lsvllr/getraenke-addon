@@ -9,6 +9,7 @@ Strichliste für den Getränke-Kühlschrank. Erreichbar über den Cloudflare-Tun
 |---|---|
 | `admin_password` | Passwort für den Admin-Bereich, solange dort keines gesetzt wurde. Leer = Standard `admin` (unsicher!). |
 | `secret_key` | Schlüssel für Login-Cookies. Leer = wird einmal erzeugt und in `.secret_key` gespeichert. |
+| `kiosk_token` | Geheimer Teil der Kindle-Adresse `https://…/kiosk/<kiosk_token>` (mind. 16 Zeichen). Leer = Kiosk aus. |
 
 ## Daten
 
