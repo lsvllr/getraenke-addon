@@ -13,7 +13,9 @@ Strichliste für den Getränke-Kühlschrank. Erreichbar über den Cloudflare-Tun
 
 Der Kindle meldet sich alle 2 Minuten mit `GET /kiosk/<kiosk_token>/ping` (Lebenszeichen).
 Wer eingecheckt ist, holt er für seine Kopfzeile von `GET /kiosk/<kiosk_token>/eingecheckt.js`.
-Alarm-Empfänger und Eigentums-Hinweis: Admin → Büro → Reader.
+USB-Sperre, Kiosk an/aus und Eigentums-Hinweis holt er etwa jede Minute von `GET /kiosk/<kiosk_token>/steuerung`
+und meldet dabei seinen Zustand (`?usb=frei|gesperrt|pin_testen&kiosk=0|1&alarm=<Nummer>`).
+Schalter, Alarm-Empfänger und Eigentums-Hinweis: Admin → Büro → Reader.
 
 ## Daten
 
