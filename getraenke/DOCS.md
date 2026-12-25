@@ -12,6 +12,7 @@ Strichliste für den Getränke-Kühlschrank. Erreichbar über den Cloudflare-Tun
 | `kiosk_token` | Geheimer Teil der Kindle-Adresse `https://…/kiosk/<kiosk_token>` (mind. 16 Zeichen). Leer = Kiosk aus. |
 
 Der Kindle meldet sich alle 2 Minuten mit `GET /kiosk/<kiosk_token>/ping` (Lebenszeichen).
+Wer eingecheckt ist, holt er für seine Kopfzeile von `GET /kiosk/<kiosk_token>/eingecheckt.js`.
 Alarm-Empfänger und Eigentums-Hinweis: Admin → Büro → Reader.
 
 ## Daten
