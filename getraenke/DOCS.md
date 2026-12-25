@@ -11,6 +11,9 @@ Strichliste für den Getränke-Kühlschrank. Erreichbar über den Cloudflare-Tun
 | `secret_key` | Schlüssel für Login-Cookies. Leer = wird einmal erzeugt und in `.secret_key` gespeichert. |
 | `kiosk_token` | Geheimer Teil der Kindle-Adresse `https://…/kiosk/<kiosk_token>` (mind. 16 Zeichen). Leer = Kiosk aus. |
 
+Der Kindle meldet sich alle 2 Minuten mit `GET /kiosk/<kiosk_token>/ping` (Lebenszeichen).
+Alarm-Empfänger und Eigentums-Hinweis: Admin → Büro → Reader.
+
 ## Daten
 
 Datenbank (`getraenke.db`) und `.secret_key` liegen in
